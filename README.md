@@ -149,7 +149,17 @@ Contributions are welcome! Please open a Pull Request or Issue to suggest new En
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-UNIX-Operating-System&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Enterprise-UNIX-Operating-System&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-UNIX-Operating-System&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-UNIX-Operating-System&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise UNIX Operating System**! If you find this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new projects or updates
+- 📢 **Sharing** it with fellow UNIX/BSD sysadmins, kernel engineers, and SREs
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
 
 ---
 
