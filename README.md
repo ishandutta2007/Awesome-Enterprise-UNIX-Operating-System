@@ -1,46 +1,50 @@
-# Awesome-Enterprise-UNIX-Operating-System
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Enterprise UNIX Operating System Ecosystem Banner" width="100%" />
+</p>
 
-## Top Enterprise UNIX Operating System Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?styee=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-UNIX-Operating-System/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-UNIX-Operating-System?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🖥️ Awesome Enterprise UNIX Operating System
 
+**Curated List of Commercial/Enterprise UNIX & Linux Operating Systems, BSD Distributions, illumos, OpenZFS, DTrace & Open-Source Infrastructure Projects**
 
-**Curated List of Commercial/Enterprise UNIX & Linux OSes & Open-Source GitHub Projects**  
-
-*Focused on Certified UNIX & BSD Operating Systems, illumos/OpenSolaris Distributions, Enterprise POSIX Server OSes, ZFS Storage & Jails/Zones Containerization, and Kernel Tracing & Security Frameworks*  
+*Focused on Certified UNIX & BSD Operating Systems, illumos/OpenSolaris Distributions, Enterprise POSIX Server OSes, OpenZFS Storage, Jails/Zones Containerization, and Kernel Tracing & Security Frameworks.*
 
 **Last updated: December 2026**
 
-
-
 This repository tracks notable **commercial/enterprise UNIX & Linux platforms** and **open-source UNIX/BSD/illumos/Linux projects** for **Enterprise UNIX Operating Systems**. These operating systems and core subsystems power mission-critical mainframe/RISC and x86_64/ARM64 servers, core banking engines, telecom switches, high-throughput network firewalls, and ZFS storage appliances—delivering multi-decade binary stability, DTrace real-time kernel observability, ZFS copy-on-write data integrity, Jails/Zones lightweight isolation, and strict POSIX compliance.
 
+**Examples** include Oracle Solaris, IBM AIX, HPE-UX, Red Hat Enterprise Linux (RHEL), SUSE Linux Enterprise Server (SLES), FreeBSD (Commercial/Enterprise Support via Klara/Foundation), Ubuntu Pro (Canonical), Rocky Linux (CIQ), OpenBSD, and NetBSD.
 
-
-**Examples** include Oracle Solaris, IBM AIX, HPE-UX, Red Hat Enterprise Linux (RHEL), SUSE Linux Enterprise Server (SLES), FreeBSD (Commercial/Enterprise Support via Klara/Foundation), Ubuntu Pro (Canonical), Rocky Linux, OpenBSD, and NetBSD (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active open-source BSD, illumos (OpenSolaris), and enterprise POSIX operating system and ecosystem tool—including FreeBSD, OpenBSD, NetBSD, DragonFly BSD, illumos distributions (OmniOS, SmartOS, OpenIndiana, Tribblix), RHEL-compatible enterprise OSes (Rocky Linux, AlmaLinux, Debian), and foundational UNIX technologies (OpenZFS, OpenDTrace, PF firewall, OpenSSH, LibreSSL) — ideal for UNIX/BSD sysadmins, kernel/systems engineers, storage architects, and infrastructure SREs.
-
-
+**Open-source emphasis**: This section highlights active open-source BSD, illumos (OpenSolaris), and enterprise POSIX operating systems and ecosystem tools—including FreeBSD, OpenBSD, NetBSD, DragonFly BSD, illumos distributions (OmniOS, SmartOS, OpenIndiana), OpenZFS, OpenDTrace, bpftrace, PF/OPNsense/pfSense firewalls, OpenSSH, and LibreSSL—ideal for UNIX/BSD sysadmins, kernel/systems engineers, storage architects, and infrastructure SREs.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🏢 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🐙 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [⚠️ Disclaimer](#-disclaimer)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global enterprise UNIX and commercial server operating system market is estimated at **$15B–$20B+ annually** (spanning mission-critical RISC/SPARC/Power UNIX estates, enterprise Linux subscriptions, and commercial BSD/ZFS support). The commercial segment is **moderately concentrated (oligopolistic)**—dominated by **IBM, Oracle, Red Hat, and SUSE**—while the open-source BSD, illumos, and ZFS ecosystem is **moderately fragmented** across specialized distributions and infrastructure projects.
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## 🏢 SaaS/Hosted Platforms
 
 | Product / Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -54,124 +58,101 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[FreeBSD Enterprise Support (Klara Systems / FreeBSD Foundation)](https://freebsd.org)** | Enterprise-supported deployments of FreeBSD powering high-throughput CDNs (Netflix Open Connect), network appliances, storage arrays, and cloud infrastructure with commercial SLAs. | Hourly development credit blocks (15, 30, or 45 credits/year) & custom LTS support subscriptions via Klara Systems | **Free forever** open-source FreeBSD OS (unlimited deployments, community-supported) | **~$2.7M** Annual Revenue (FreeBSD Foundation, 2025) |
 | **[OpenBSD (Commercial Support & Appliances)](https://openbsd.org)** | Proactively security-audited BSD UNIX operating system celebrated for code correctness, privilege separation, PF packet filtering, and powering commercial security gateways worldwide. | Commercial appliance & consulting rates via third-party vendors (e.g., OpenBSD-based firewalls/gateways) | **Free forever** open-source OpenBSD OS (unlimited deployments, community-supported) | **~$300K–$500K** Est. Annual Donations (OpenBSD Foundation) |
 
+---
 
+## 🐙 Open-Source GitHub Projects
 
-- **[NetBSD (Commercial Embedded & Enterprise Support)](https://netbsd.org)**  
+Sorted by GitHub star count (descending):
 
-  Highly portable, clean-design BSD UNIX operating system running across 50+ hardware architectures from enterprise servers and storage systems to specialized embedded appliances.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[FreeBSD (`freebsd/freebsd-src`)](https://github.com)**  
-
-  Flagship open-source, full-featured BSD UNIX operating system renowned for its high-performance network stack, native OpenZFS root filesystem, FreeBSD Jails containerization, DTrace, and bhyve hypervisor.
-
-
-
-- **[OpenBSD (`openbsd/src`)](https://github.com)**  
-
-  World-renowned security-first open-source BSD UNIX operating system created by Theo de Raadt—originating OpenSSH, PF (Packet Filter), LibreSSL, `pledge(2)`, `unveil(2)`, and `doas`.
-
-
-
-- **[NetBSD (`NetBSD/src`)](https://github.com)**  
-
-  Cleanly engineered, ultra-portable open-source BSD UNIX operating system featuring the `pkgsrc` cross-platform package manager, NPF packet filter, and rump kernel architecture.
-
-
-
-- **[DragonFly BSD (`DragonFlyBSD/DragonFlyBSD`)](https://github.com)**  
-
-  Innovative open-source BSD UNIX operating system forked from FreeBSD 4 featuring the HAMMER2 copy-on-write cluster filesystem, lightweight kernel threads (LWKT), and symmetric multiprocessing optimizations.
-
-
-
-- **[illumos (`illumos/illumos-gate`)](https://github.com)**  
-
-  Premier open-source UNIX operating system kernel and userland (community continuation of OpenSolaris) maintaining native ZFS, DTrace, Zones, Crossbow network virtualization, and SMF (Service Management Facility).
-
-
-
-- **[OmniOS Community Edition (`omniosorg/omnios-build`)](https://github.com)**  
-
-  Server-focused, rock-solid open-source illumos distribution engineered for enterprise ZFS storage servers, Zones/bhyve/KVM virtualization hosts, and high-availability data center infrastructure.
-
-
-
-- **[SmartOS (`TritonDataCenter/smartos-live`)](https://github.com)**  
-
-  Cloud-native, live-booting open-source hypervisor OS built on illumos combining ZFS, DTrace, OS Zones, LX-branded Linux zones, and KVM/bhyve hardware virtualization in RAM.
-
-
-
-- **[OpenIndiana (`OpenIndiana/oi-userland`) & Tribblix (`tribblix`)](https://github.com)**  
-
-  Community-driven open-source illumos distributions preserving the classic OpenSolaris server and workstation experience with IPS (`pkg`) and SVR4 package management.
-
-
-
-- **[Rocky Linux (`rocky-linux`) & AlmaLinux (`AlmaLinux`)](https://github.com)**  
-
-  Leading community-owned, 1:1 binary-compatible RHEL enterprise Linux distributions delivering 10-year production lifecycles, SELinux, and drop-in enterprise compatibility.
-
-
-
-- **[Debian (`debian` / Salsa GitLab)](https://debian.org)**  
-
-  Universal, community-governed open-source POSIX/Linux operating system celebrated for unmatched stability, multi-architecture support, and strict free-software governance.
-
-
-
-- **[OpenZFS (`openzfs/zfs`)](https://github.com)**  
-
+- **[OpenZFS (`openzfs/zfs`)](https://github.com/openzfs/zfs)** [![GitHub Repo stars](https://img.shields.io/github/stars/openzfs/zfs?style=social&color=white)](https://github.com/openzfs/zfs/stargazers)  
   Industry-standard open-source copy-on-write filesystem and volume manager originating in Solaris—delivering 256-bit block checksums, self-healing RAID-Z, atomic snapshots, and `zfs send/receive` across FreeBSD, illumos, and Linux.
 
+- **[bpftrace (`bpftrace/bpftrace`)](https://github.com/bpftrace/bpftrace)** [![GitHub Repo stars](https://img.shields.io/github/stars/bpftrace/bpftrace?style=social&color=white)](https://github.com/bpftrace/bpftrace/stargazers)  
+  High-level eBPF-based dynamic kernel and user-space tracing language inspired by DTrace for zero-overhead production latency, syscall, and I/O diagnostics.
 
+- **[FreeBSD (`freebsd/freebsd-src`)](https://github.com/freebsd/freebsd-src)** [![GitHub Repo stars](https://img.shields.io/github/stars/freebsd/freebsd-src?style=social&color=white)](https://github.com/freebsd/freebsd-src/stargazers)  
+  Flagship open-source, full-featured BSD UNIX operating system renowned for its high-performance network stack, native OpenZFS root filesystem, FreeBSD Jails containerization, DTrace, and bhyve hypervisor.
 
-- **[OpenSSH (`openssh/openssh-portable`)](https://github.com)**  
+- **[pfSense CE (`pfsense/pfsense`)](https://github.com/pfsense/pfsense)** [![GitHub Repo stars](https://img.shields.io/github/stars/pfsense/pfsense?style=social&color=white)](https://github.com/pfsense/pfsense/stargazers)  
+  Enterprise-grade open-source FreeBSD-based firewall and router platform harnessing OpenBSD's `PF` packet filter, WireGuard/IPsec VPNs, and CARP high availability.
 
+- **[OPNsense (`opnsense/core`)](https://github.com/opnsense/core)** [![GitHub Repo stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
+  Modern, security-focused open-source FreeBSD-based Next-Generation Firewall and routing platform with Suricata IDS/IPS, Traffic Shaping, and plugin extensibility.
+
+- **[OpenSSH (`openssh/openssh-portable`)](https://github.com/openssh/openssh-portable)** [![GitHub Repo stars](https://img.shields.io/github/stars/openssh/openssh-portable?style=social&color=white)](https://github.com/openssh/openssh-portable/stargazers)  
   Ubiquitous open-source suite of secure remote login, SFTP file transfer, and cryptographic tunneling utilities developed by the OpenBSD project and shipped on virtually every UNIX/Linux OS.
 
+- **[OpenBSD (`openbsd/src`)](https://github.com/openbsd/src)** [![GitHub Repo stars](https://img.shields.io/github/stars/openbsd/src?style=social&color=white)](https://github.com/openbsd/src/stargazers)  
+  World-renowned security-first open-source BSD UNIX operating system created by Theo de Raadt—originating OpenSSH, PF (Packet Filter), LibreSSL, `pledge(2)`, `unveil(2)`, and `doas`.
 
-
-- **[LibreSSL (`libressl/portable`)](https://github.com)**  
-
-  Modernized, security-audited open-source TLS/crypto stack forked from OpenSSL by the OpenBSD team focusing on clean C code, memory safety, and modern cipher defaults.
-
-
-
-- **[OPNsense (`opnsense/core`) & pfSense CE (`pfsense/pfsense`)](https://github.com)**  
-
-  Enterprise-grade open-source FreeBSD-based Next-Generation Firewalls and routers harnessing OpenBSD's `PF` packet filter, WireGuard/IPsec VPNs, CARP high availability, and Suricata IDS/IPS.
-
-
-
-- **[TrueNAS CORE & TrueNAS SCALE (`truenas/middleware`)](https://github.com)**  
-
+- **[TrueNAS CORE & SCALE (`truenas/middleware`)](https://github.com/truenas/middleware)** [![GitHub Repo stars](https://img.shields.io/github/stars/truenas/middleware?style=social&color=white)](https://github.com/truenas/middleware/stargazers)  
   Enterprise-class open-source ZFS storage operating systems built on FreeBSD and Debian delivering unified NFSv4, SMB3, iSCSI, Fibre Channel, and S3 storage appliances.
 
+- **[illumos (`illumos/illumos-gate`)](https://github.com/illumos/illumos-gate)** [![GitHub Repo stars](https://img.shields.io/github/stars/illumos/illumos-gate?style=social&color=white)](https://github.com/illumos/illumos-gate/stargazers)  
+  Premier open-source UNIX operating system kernel and userland (community continuation of OpenSolaris) maintaining native ZFS, DTrace, Zones, Crossbow network virtualization, and SMF (Service Management Facility).
 
+- **[SmartOS (`TritonDataCenter/smartos-live`)](https://github.com/TritonDataCenter/smartos-live)** [![GitHub Repo stars](https://img.shields.io/github/stars/TritonDataCenter/smartos-live?style=social&color=white)](https://github.com/TritonDataCenter/smartos-live/stargazers)  
+  Cloud-native, live-booting open-source hypervisor OS built on illumos combining ZFS, DTrace, OS Zones, LX-branded Linux zones, and KVM/bhyve hardware virtualization in RAM.
 
-- **[BastilleBSD (`BastilleBSD/bastille`) & Pot (`bsdpot/pot`)](https://github.com)**  
+- **[LibreSSL (`libressl/portable`)](https://github.com/libressl/portable)** [![GitHub Repo stars](https://img.shields.io/github/stars/libressl/portable?style=social&color=white)](https://github.com/libressl/portable/stargazers)  
+  Modernized, security-audited open-source TLS/crypto stack forked from OpenSSL by the OpenBSD team focusing on clean C code, memory safety, and modern cipher defaults.
 
-  Modern open-source container and orchestration frameworks automating FreeBSD Jails templates, ZFS dataset cloning, VNET virtual network stacks, and Nomad cluster scheduling.
+- **[FreeBSD Ports (`freebsd/freebsd-ports`)](https://github.com/freebsd/freebsd-ports)** [![GitHub Repo stars](https://img.shields.io/github/stars/freebsd/freebsd-ports?style=social&color=white)](https://github.com/freebsd/freebsd-ports/stargazers)  
+  Massive open-source source/binary package build system managing 30,000+ server and enterprise software packages for FreeBSD.
 
+- **[BastilleBSD (`BastilleBSD/bastille`)](https://github.com/BastilleBSD/bastille)** [![GitHub Repo stars](https://img.shields.io/github/stars/BastilleBSD/bastille?style=social&color=white)](https://github.com/BastilleBSD/bastille/stargazers)  
+  Modern open-source container and orchestration framework automating FreeBSD Jails templates, ZFS dataset cloning, and VNET virtual network stacks.
 
+- **[NetBSD (`NetBSD/src`)](https://github.com/NetBSD/src)** [![GitHub Repo stars](https://img.shields.io/github/stars/NetBSD/src?style=social&color=white)](https://github.com/NetBSD/src/stargazers)  
+  Cleanly engineered, ultra-portable open-source BSD UNIX operating system featuring the `pkgsrc` cross-platform package manager, NPF packet filter, and rump kernel architecture.
 
-- **[pkgsrc (`NetBSD/pkgsrc`) & FreeBSD Ports (`freebsd/freebsd-ports`)](https://github.com)**  
+- **[CBSD (`cbsd/cbsd`)](https://github.com/cbsd/cbsd)** [![GitHub Repo stars](https://img.shields.io/github/stars/cbsd/cbsd?style=social&color=white)](https://github.com/cbsd/cbsd/stargazers)  
+  Unified open-source management framework for FreeBSD Jails, bhyve, and Xen virtualization with ZFS integration and cluster orchestration.
 
-  Massive, portable open-source source/binary package build systems managing 30,000+ server packages across FreeBSD, NetBSD, illumos, SmartOS, macOS, and Linux.
+- **[DragonFly BSD (`DragonFlyBSD/DragonFlyBSD`)](https://github.com/DragonFlyBSD/DragonFlyBSD)** [![GitHub Repo stars](https://img.shields.io/github/stars/DragonFlyBSD/DragonFlyBSD?style=social&color=white)](https://github.com/DragonFlyBSD/DragonFlyBSD/stargazers)  
+  Innovative open-source BSD UNIX operating system forked from FreeBSD 4 featuring the HAMMER2 copy-on-write cluster filesystem, lightweight kernel threads (LWKT), and symmetric multiprocessing optimizations.
 
+- **[VyOS (`vyos/vyos-1x`)](https://github.com/vyos/vyos-1x)** [![GitHub Repo stars](https://img.shields.io/github/stars/vyos/vyos-1x?style=social&color=white)](https://github.com/vyos/vyos-1x/stargazers)  
+  Open-source enterprise network operating system (router, firewall, VPN) built on Debian with unified CLI, BGP/OSPF routing, and WireGuard/IPsec support.
 
+- **[HardenedBSD (`HardenedBSD/hardenedBSD`)](https://github.com/HardenedBSD/hardenedBSD)** [![GitHub Repo stars](https://img.shields.io/github/stars/HardenedBSD/hardenedBSD?style=social&color=white)](https://github.com/HardenedBSD/hardenedBSD/stargazers)  
+  Security-enhanced fork of FreeBSD implementing ASLR, PaX-inspired exploit mitigations, SafeStack, and hardened kernel defaults.
 
-- **[OpenDTrace (`opendtrace/opendtrace`) & bpftrace (`bpftrace/bpftrace`)](https://github.com)**  
+- **[pkgsrc (`NetBSD/pkgsrc`)](https://github.com/NetBSD/pkgsrc)** [![GitHub Repo stars](https://img.shields.io/github/stars/NetBSD/pkgsrc?style=social&color=white)](https://github.com/NetBSD/pkgsrc/stargazers)  
+  Portable open-source package management system supporting NetBSD, illumos, SmartOS, FreeBSD, macOS, and Linux.
 
-  High-level open-source dynamic kernel and user-space tracing frameworks enabling zero-overhead production latency, syscall, and I/O diagnostics across UNIX and Linux kernels.
+- **[OpenDTrace (`opendtrace/opendtrace`)](https://github.com/opendtrace/opendtrace)** [![GitHub Repo stars](https://img.shields.io/github/stars/opendtrace/opendtrace?style=social&color=white)](https://github.com/opendtrace/opendtrace/stargazers)  
+  Open-source dynamic kernel and user-space tracing framework bringing Solaris DTrace capabilities to modern UNIX-like kernels.
 
+- **[Pot (`bsdpot/pot`)](https://github.com/bsdpot/pot)** [![GitHub Repo stars](https://img.shields.io/github/stars/bsdpot/pot?style=social&color=white)](https://github.com/bsdpot/pot/stargazers)  
+  Lightweight FreeBSD Jails containerization and Nomad cluster scheduling toolset.
 
+- **[OpenIndiana (`OpenIndiana/oi-userland`)](https://github.com/OpenIndiana/oi-userland)** [![GitHub Repo stars](https://img.shields.io/github/stars/OpenIndiana/oi-userland?style=social&color=white)](https://github.com/OpenIndiana/oi-userland/stargazers)  
+  Community-driven open-source illumos distribution preserving the classic OpenSolaris server and workstation experience with IPS (`pkg`) package management.
 
-- **[MidnightBSD (`MidnightBSD/src`) & GhostBSD (`ghostbsd/ghostbsd-src`)](https://github.com)**
+- **[GhostBSD (`ghostbsd/ghostbsd-src`)](https://github.com/ghostbsd/ghostbsd-src)** [![GitHub Repo stars](https://img.shields.io/github/stars/ghostbsd/ghostbsd-src?style=social&color=white)](https://github.com/ghostbsd/ghostbsd-src/stargazers)  
+  User-friendly FreeBSD-based desktop and workstation OS with native ZFS and pre-configured MATE/XFCE environments.
+
+- **[MidnightBSD (`MidnightBSD/src`)](https://github.com/MidnightBSD/src)** [![GitHub Repo stars](https://img.shields.io/github/stars/MidnightBSD/src?style=social&color=white)](https://github.com/MidnightBSD/src/stargazers)  
+  BSD-derived operating system focused on ease of use, `mports` package management, and desktop/server versatility.
+
+- **[OmniOS Community Edition (`omniosorg/omnios-build`)](https://github.com/omniosorg/omnios-build)** [![GitHub Repo stars](https://img.shields.io/github/stars/omniosorg/omnios-build?style=social&color=white)](https://github.com/omniosorg/omnios-build/stargazers)  
+  Server-focused, rock-solid open-source illumos distribution engineered for enterprise ZFS storage servers, Zones/bhyve/KVM virtualization hosts, and high-availability data center infrastructure.
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please open a Pull Request or Issue to suggest new Enterprise UNIX, BSD, illumos, or OpenZFS projects, update pricing/metrics, or fix broken links.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-UNIX-Operating-System&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Enterprise-UNIX-Operating-System&Date)
+
+---
+
+## ⚠️ Disclaimer
+
+This list is curated for informational and educational purposes. Pricing, free tier limits, company valuations, and GitHub star counts are point-in-time snapshots and may change over time.

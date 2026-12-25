@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1c"/>
+      <stop offset="50%" stop-color="#11192e"/>
+      <stop offset="100%" stop-color="#0b1324"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- Animated Background Orbs (strictly behind text) -->
+  <circle cx="220" cy="150" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="150;120;150" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="160" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;190;160" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Pulse Line at Bottom -->
+  <path d="M 0 275 L 300 275 L 320 262 L 340 285 L 360 275 L 1200 275" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.45">
+    <animate attributeName="stroke-dasharray" values="0,1200;1200,0" dur="4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Foreground Title & Subtitle (always on top, crisp & unobstructed) -->
+  <g transform="translate(60, 88)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Enterprise UNIX Operating System
+    </text>
+    <text x="0" y="38" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#94a3b8">
+      Certified UNIX, BSD, illumos, OpenZFS, DTrace, Jails/Zones &amp; Enterprise POSIX Ecosystem
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 68)">
+      <rect x="0" y="0" width="120" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+      <text x="60" y="20" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="#38bdf8">UNIX / BSD</text>
+
+      <rect x="134" y="0" width="110" height="30" rx="15" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+      <text x="189" y="20" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="#10b981">OpenZFS</text>
+
+      <rect x="258" y="0" width="110" height="30" rx="15" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+      <text x="313" y="20" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="#f59e0b">DTrace</text>
+
+      <rect x="382" y="0" width="135" height="30" rx="15" fill="#0f172a" stroke="#a855f7" stroke-width="1.5"/>
+      <text x="449" y="20" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="#a855f7">Jails / Zones</text>
+
+      <rect x="531" y="0" width="135" height="30" rx="15" fill="#0f172a" stroke="#ec4899" stroke-width="1.5"/>
+      <text x="598" y="20" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="#ec4899">POSIX / RHEL</text>
+    </g>
+  </g>
+</svg>
