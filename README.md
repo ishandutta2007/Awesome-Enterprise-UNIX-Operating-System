@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?styee=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-UNIX-Operating-System/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-UNIX-Operating-System?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-UNIX-Operating-System/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-UNIX-Operating-System?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -62,7 +62,7 @@ The global enterprise UNIX and commercial server operating system market is esti
 
 ## 🐙 Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[OpenZFS (`openzfs/zfs`)](https://github.com/openzfs/zfs)** [![GitHub Repo stars](https://img.shields.io/github/stars/openzfs/zfs?style=social&color=white)](https://github.com/openzfs/zfs/stargazers)  
   Industry-standard open-source copy-on-write filesystem and volume manager originating in Solaris—delivering 256-bit block checksums, self-healing RAID-Z, atomic snapshots, and `zfs send/receive` across FreeBSD, illumos, and Linux.
@@ -165,4 +165,13 @@ Thank you for exploring **Awesome Enterprise UNIX Operating System**! If you fin
 
 ## ⚠️ Disclaimer
 
-This list is curated for informational and educational purposes. Pricing, free tier limits, company valuations, and GitHub star counts are point-in-time snapshots and may change over time.
+This list is curated for informational and educational purposes. Pricing, free tier limits, company valuations, and GitHub Stars_Counts are point-in-time snapshots and may change over time.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-UNIX-Operating-System&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-UNIX-Operating-System_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-UNIX-Operating-System_growth.svg">
+  </picture>
+</a>
